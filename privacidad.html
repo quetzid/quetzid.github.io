@@ -71,35 +71,37 @@ footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
 </ul>
 <h2>3. Respaldos</h2>
 <p>Si creas un respaldo, Quetzid genera un archivo con tus documentos y sus fotos, cifrado con la contraseña que elijas (Argon2id y XChaCha20-Poly1305). Tú decides dónde guardarlo: Quetzid no lo sube a ningún lado. Si lo guardas en un servicio en la nube, ese servicio guarda el archivo cifrado y se rige por su propia política de privacidad. Sin la contraseña nadie puede abrirlo, y si la olvidas no se puede recuperar.</p>
-<h2>4. Cámara y lectura de texto</h2>
+<h2>4. Compartir una copia</h2>
+<p>Si compartes un documento, Quetzid crea una copia con una marca de agua que dice para quién es y la fecha, y la entrega a la app que tú elijas (por ejemplo, WhatsApp o el correo). Desde ese momento la copia sale de Quetzid y queda bajo las reglas de esa app y de quien la recibe. Quetzid borra su copia temporal la próxima vez que compartes algo o que abres la app. El documento guardado no cambia.</p>
+<h2>5. Cámara y lectura de texto</h2>
 <ul>
-<li>Para escanear, Quetzid usa el escáner de documentos de Google Play services, que funciona en tu teléfono. Quetzid recibe la foto, la cifra y borra la copia temporal.</li>
+<li>Para escanear, Quetzid usa el escáner de documentos de Google Play services, que funciona en tu teléfono. También puedes tomar la foto con la app de cámara del teléfono o elegir una foto de tu galería. Quetzid recibe la foto, le quita la ubicación y otros datos ocultos, la cifra y borra la copia temporal.</li>
 <li>El texto de la foto se lee dentro del teléfono con ML Kit, de Google. Las fotos y el texto no salen del teléfono.</li>
 <li>ML Kit envía a Google datos de diagnóstico y uso: información del dispositivo (fabricante, modelo y versión del sistema), de la app (nombre y versión), un identificador por instalación que no está pensado para identificar a la persona, medidas de rendimiento y códigos de error. Según Google, estos datos viajan cifrados, se usan para diagnosticar y mejorar ML Kit y no se transfieren a terceros.</li>
 </ul>
 <p>Más información: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a> y la política de privacidad de Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-<h2>5. Huella y rostro</h2>
+<h2>6. Huella y rostro</h2>
 <p>La verificación de huella o rostro la hace el sistema del teléfono. Quetzid nunca recibe ni guarda tu huella ni tu rostro: solo se entera de si la verificación fue correcta.</p>
-<h2>6. Avisos de vencimiento</h2>
+<h2>7. Avisos de vencimiento</h2>
 <p>Los avisos se programan dentro del teléfono, sin internet. En la pantalla de bloqueo no se muestra su contenido.</p>
-<h2>7. Ícono según la estación</h2>
+<h2>8. Ícono según la estación</h2>
 <p>Si activas esta opción, Quetzid usa el país configurado en el teléfono para saber si estás en el hemisferio norte o sur. No usa tu ubicación.</p>
-<h2>8. Permisos</h2>
+<h2>9. Permisos</h2>
 <ul>
 <li><strong>Notificaciones:</strong> para los avisos de vencimiento.</li>
 <li><strong>Biometría:</strong> para desbloquear con huella o rostro.</li>
 <li><strong>Iniciar al encender el teléfono:</strong> para volver a programar los avisos después de reiniciar.</li>
 </ul>
-<p>Quetzid no pide acceso a tu ubicación, contactos, micrófono ni a tus archivos. Al crear o restaurar un respaldo, solo guarda o abre el archivo que tú eliges.</p>
-<h2>9. Cómo borrar tus datos</h2>
+<p>Quetzid no pide acceso a tu ubicación, contactos, micrófono ni a tus archivos. Al crear o restaurar un respaldo, solo guarda o abre el archivo que tú eliges, y de tu galería solo recibe la foto que eliges.</p>
+<h2>10. Cómo borrar tus datos</h2>
 <p>Puedes borrar un documento desde su detalle, o todos desde Ajustes → Tus datos → Borrar todos mis documentos. Desinstalar la app también borra todo. Lo que se borra no se puede recuperar, salvo desde un respaldo que hayas creado. Los archivos de respaldo los borras tú desde donde los guardaste.</p>
-<h2>10. Menores de edad</h2>
+<h2>11. Menores de edad</h2>
 <p>Quetzid no está dirigida a menores de 13 años y no recopila a propósito datos de ellos.</p>
-<h2>11. Quetzid no es una app oficial</h2>
+<h2>12. Quetzid no es una app oficial</h2>
 <p>Quetzid no pertenece ni está afiliada a RENAP ni a ninguna institución de gobierno. Las copias guardadas en la app no sustituyen a tus documentos originales.</p>
-<h2>12. Cambios a esta política</h2>
+<h2>13. Cambios a esta política</h2>
 <p>Si esta política cambia, la nueva versión se publicará en esta página con su fecha. Si el cambio es importante, también se avisará dentro de la app.</p>
-<h2>13. Contacto</h2>
+<h2>14. Contacto</h2>
 <p>Si tienes preguntas sobre tu privacidad en Quetzid, escribe a <a href="mailto:quetzid.app@gmail.com">quetzid.app@gmail.com</a>.</p>
 </div>
 <footer>Quetzid · Hecha en Guatemala · <a href="mailto:quetzid.app@gmail.com">quetzid.app@gmail.com</a></footer>
