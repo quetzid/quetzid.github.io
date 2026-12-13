@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quetzid · Your identity, free and secure</title>
+<meta name="description" content="Quetzid keeps your identity documents encrypted on your phone and reminds you before they expire.">
+<link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --fondo:#F4F6F1; --superficie:#FFFFFF; --tinta:#0F1A17; --gris:#4B5A55; --enlace:#0B5E46; --verde:#0B7A5B; --borde:#E2E8E3; --jade:#12A174; }
+@media (prefers-color-scheme: dark) {
+  :root { --fondo:#0E1513; --superficie:#18211E; --tinta:#EEF3F0; --gris:#A9B8B1; --enlace:#5FD3A8; --verde:#12A174; --borde:#26322E; --jade:#5FD3A8; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--fondo); color:var(--tinta); font:17px/1.65 'Plus Jakarta Sans', system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom: 28px; }
+header img { height: 48px; vertical-align: middle; }
+header > a { display:flex; align-items:center; gap:8px; text-decoration:none; }
+.marca { font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 26px; color: var(--tinta); }
+.marca span { color: var(--jade); }
+nav a { color: var(--enlace); font-weight: 600; text-decoration: none; margin-left: 16px; }
+h1 { font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p, li { color: var(--tinta); }
+.nota { color: var(--gris); }
+a { color: var(--enlace); overflow-wrap: anywhere; }
+.tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: 20px; padding: 8px 28px 24px; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
+.lema { font-size: 22px; color: var(--gris); margin: 0 0 24px; }
+.puntos { display:grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin: 24px 0; }
+.punto { background: var(--superficie); border: 1px solid var(--borde); border-radius: 18px; padding: 16px 18px; }
+.punto b { display:block; margin-bottom: 4px; }
+.boton { display:inline-block; background: var(--verde); color: #fff; padding: 12px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header><a href="en.html"><picture><source srcset="logo-noche.svg" media="(prefers-color-scheme: dark)"><img src="logo.svg" alt=""></picture><span class="marca">quetz<span>id</span></span></a><nav><a href="privacy.html">Privacy</a><a href="./" lang="es">Español</a></nav></header>
+<h1>Your identity documents, always with you</h1>
+<p class="lema">Your identity, free and secure.</p>
+<p>Quetzid keeps your national ID, passport, driver's licenses and visas on your phone, with the real photo
+of each document, and reminds you before they expire.</p>
+<div class="puntos">
+<div class="punto"><b>Only on your phone</b>No accounts, no cloud and no servers. No one else can see your documents.</div>
+<div class="punto"><b>Fully encrypted</b>Every photo and detail is encrypted and opens with your PIN, fingerprint or face.</div>
+<div class="punto"><b>Scan and done</b>The app crops the photo and reads the details for you: name, number and dates.</div>
+<div class="punto"><b>Encrypted backup</b>Move your documents to another phone with a file protected by your password.</div>
+<div class="punto"><b>No ads</b>Quetzid shows no ads and does not sell your data.</div>
+</div>
+<p class="nota">Coming soon to Google Play. The app is currently in Spanish. Quetzid is not an official app and is not affiliated with RENAP or any government agency.</p>
+<footer>Quetzid · Made in Guatemala · <a href="mailto:quetzid.app@gmail.com">quetzid.app@gmail.com</a></footer>
+</main>
+</body>
+</html>
