@@ -8,9 +8,9 @@
 <link rel="icon" href="icono.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root { --fondo:#F4F6F1; --superficie:#FFFFFF; --tinta:#0F1A17; --gris:#4B5A55; --enlace:#0B5E46; --verde:#0B7A5B; --borde:#E2E8E3; --jade:#12A174; }
+:root { --fondo:#F4F6F1; --superficie:#FFFFFF; --tinta:#0F1A17; --gris:#4B5A55; --enlace:#0B5E46; --verde:#0B7A5B; --borde:#E2E8E3; --jade:#12A174; --sobreverde:#FFFFFF; }
 @media (prefers-color-scheme: dark) {
-  :root { --fondo:#0E1513; --superficie:#18211E; --tinta:#EEF3F0; --gris:#A9B8B1; --enlace:#5FD3A8; --verde:#12A174; --borde:#26322E; --jade:#5FD3A8; }
+  :root { --fondo:#0E1513; --superficie:#18211E; --tinta:#EEF3F0; --gris:#A9B8B1; --enlace:#5FD3A8; --verde:#12A174; --borde:#26322E; --jade:#5FD3A8; --sobreverde:#04110C; }
 }
 * { box-sizing: border-box; }
 body { margin:0; background:var(--fondo); color:var(--tinta); font:17px/1.65 'Plus Jakarta Sans', system-ui, sans-serif; }
@@ -34,7 +34,10 @@ footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
 .puntos { display:grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin: 24px 0; }
 .punto { background: var(--superficie); border: 1px solid var(--borde); border-radius: 18px; padding: 16px 18px; }
 .punto b { display:block; margin-bottom: 4px; }
-.boton { display:inline-block; background: var(--verde); color: #fff; padding: 12px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.apoyo { background: var(--superficie); border: 1px solid var(--borde); border-radius: 20px; padding: 20px 22px; margin: 8px 0 24px; }
+.apoyo b { font-size: 19px; }
+.apoyo p { margin: 6px 0 16px; color: var(--gris); }
+.boton { display:inline-block; background: var(--verde); color: var(--sobreverde); padding: 12px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; }
 </style>
 </head>
 <body>
@@ -50,6 +53,11 @@ of each document, and reminds you before they expire.</p>
 <div class="punto"><b>Scan and done</b>The app crops the photo and reads the details for you: name, number and dates.</div>
 <div class="punto"><b>Encrypted backup</b>Move your documents to another phone with a file protected by your password.</div>
 <div class="punto"><b>No ads</b>Quetzid shows no ads and does not sell your data.</div>
+</div>
+<div class="apoyo">
+<b>Support Quetzid</b>
+<p>Quetzid is free and has no ads. If you find it useful, you can buy me a coffee to help publish and maintain it.</p>
+<a class="boton" href="https://paypal.me/jesserbet" rel="noopener">Support with PayPal</a>
 </div>
 <p class="nota">Coming soon to Google Play. The app is currently in Spanish. Quetzid is not an official app and is not affiliated with RENAP or any government agency.</p>
 <footer>Quetzid · Made in Guatemala · <a href="mailto:quetzid.app@gmail.com">quetzid.app@gmail.com</a></footer>
