@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Quetzid</title>
+<meta name="description" content="How Quetzid protects your identity documents: everything is encrypted and stays on your phone.">
+<link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --fondo:#F4F6F1; --superficie:#FFFFFF; --tinta:#0F1A17; --gris:#4B5A55; --enlace:#0B5E46; --verde:#0B7A5B; --borde:#E2E8E3; --jade:#12A174; }
+@media (prefers-color-scheme: dark) {
+  :root { --fondo:#0E1513; --superficie:#18211E; --tinta:#EEF3F0; --gris:#A9B8B1; --enlace:#5FD3A8; --verde:#12A174; --borde:#26322E; --jade:#5FD3A8; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--fondo); color:var(--tinta); font:17px/1.65 'Plus Jakarta Sans', system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom: 28px; }
+header img { height: 48px; vertical-align: middle; }
+header > a { display:flex; align-items:center; gap:8px; text-decoration:none; }
+.marca { font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 26px; color: var(--tinta); }
+.marca span { color: var(--jade); }
+nav a { color: var(--enlace); font-weight: 600; text-decoration: none; margin-left: 16px; }
+h1 { font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p, li { color: var(--tinta); }
+.nota { color: var(--gris); }
+a { color: var(--enlace); overflow-wrap: anywhere; }
+.tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: 20px; padding: 8px 28px 24px; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
+.lema { font-size: 22px; color: var(--gris); margin: 0 0 24px; }
+.puntos { display:grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin: 24px 0; }
+.punto { background: var(--superficie); border: 1px solid var(--borde); border-radius: 18px; padding: 16px 18px; }
+.punto b { display:block; margin-bottom: 4px; }
+.boton { display:inline-block; background: var(--verde); color: #fff; padding: 12px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header><a href="./"><picture><source srcset="logo-noche.svg" media="(prefers-color-scheme: dark)"><img src="logo.svg" alt=""></picture><span class="marca">quetz<span>id</span></span></a><nav><a href="./">Home</a><a href="privacidad.html" lang="es">Español</a></nav></header>
+<h1>Privacy policy</h1>
+<div class="tarjeta">
+<p>Effective December 13, 2026.</p>
+<p>Quetzid is an app for keeping digital copies of your identity documents (national ID, passport, driver's licenses, visas and others) on your phone and reminding you before they expire. It is developed by Jesser Betancourth in Guatemala.</p>
+<h2>Summary</h2>
+<ul>
+<li>Your documents are stored <strong>only on your phone</strong> and <strong>encrypted</strong>. Quetzid has no accounts and no servers.</li>
+<li>No one else can see them, not even Quetzid's developer.</li>
+<li>Quetzid has no ads, does not sell data and uses no tracking tools of its own.</li>
+<li>Google's text recognizer (ML Kit) sends Google technical usage data, but <strong>never your photos or the text of your documents</strong>.</li>
+</ul>
+<h2>1. What data Quetzid stores</h2>
+<ul>
+<li>Photos of your documents (front and back).</li>
+<li>The details you type or the app reads from the photos: document type, holder's name, number, country, license class, and dates of birth, issue and expiry.</li>
+<li>Your settings: reminders, auto-lock time and app icon.</li>
+<li>Your PIN is not stored. Only a value derived from it (with Argon2id) is kept to check it.</li>
+</ul>
+<p>All of this stays on your phone. Quetzid does not send it to any server.</p>
+<h2>2. How it is protected</h2>
+<ul>
+<li>Photos and details are encrypted with XChaCha20-Poly1305, and each document has its own key.</li>
+<li>The main key is protected by your PIN and, if you turn on fingerprint or face unlock, by the phone's secure key store (Android Keystore).</li>
+<li>The app locks itself, blocks screenshots and hides its content in the recent apps list.</li>
+<li>Your documents are not included in the phone's automatic backups.</li>
+</ul>
+<h2>3. Camera and text recognition</h2>
+<ul>
+<li>To scan, Quetzid uses the Google Play services document scanner, which runs on your phone. Quetzid receives the photo, encrypts it and deletes the temporary copy.</li>
+<li>The text in the photo is read on the phone with Google's ML Kit. Photos and text never leave the phone.</li>
+<li>ML Kit sends Google diagnostic and usage data: device information (manufacturer, model and OS version), app information (package name and version), a per-installation identifier that is not intended to identify the person, performance metrics and error codes. According to Google, this data is encrypted in transit, used to diagnose and improve ML Kit, and not transferred to third parties.</li>
+</ul>
+<p>More information: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a> and Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<h2>4. Fingerprint and face</h2>
+<p>Fingerprint and face checks are done by the phone's system. Quetzid never receives or stores your fingerprint or face: it is only told whether the check succeeded.</p>
+<h2>5. Expiry reminders</h2>
+<p>Reminders are scheduled on the phone, without internet. Their content is hidden on the lock screen.</p>
+<h2>6. Seasonal icon</h2>
+<p>If you turn this option on, Quetzid uses the country set on your phone to know whether you are in the northern or southern hemisphere. It does not use your location.</p>
+<h2>7. Permissions</h2>
+<ul>
+<li><strong>Notifications:</strong> for expiry reminders.</li>
+<li><strong>Biometrics:</strong> to unlock with fingerprint or face.</li>
+<li><strong>Run at startup:</strong> to reschedule reminders after the phone restarts.</li>
+</ul>
+<p>Quetzid does not ask for access to your location, contacts, microphone or files.</p>
+<h2>8. How to delete your data</h2>
+<p>You can delete a document from its details screen, or all of them from Ajustes → Tus datos → Borrar todos mis documentos (Settings → Your data → Delete all my documents). Uninstalling the app also deletes everything. Since there are no cloud copies, deleted data cannot be recovered.</p>
+<h2>9. Children</h2>
+<p>Quetzid is not directed to children under 13 and does not knowingly collect their data.</p>
+<h2>10. Quetzid is not an official app</h2>
+<p>Quetzid is not owned by or affiliated with RENAP or any government agency. The copies stored in the app do not replace your original documents.</p>
+<h2>11. Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted on this page with its date. Important changes will also be announced in the app.</p>
+<h2>12. Contact</h2>
+<p>For questions about your privacy in Quetzid, write to <a href="mailto:quetzid.app@gmail.com">quetzid.app@gmail.com</a>.</p>
+</div>
+<footer>Quetzid · Made in Guatemala · <a href="mailto:quetzid.app@gmail.com">quetzid.app@gmail.com</a></footer>
+</main>
+</body>
+</html>

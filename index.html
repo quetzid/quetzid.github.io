@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quetzid · Tu identidad, libre y segura</title>
+<meta name="description" content="Quetzid guarda tus documentos de identidad en tu teléfono, cifrados, y te avisa antes de que venzan.">
+<link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --fondo:#F4F6F1; --superficie:#FFFFFF; --tinta:#0F1A17; --gris:#4B5A55; --enlace:#0B5E46; --verde:#0B7A5B; --borde:#E2E8E3; --jade:#12A174; }
+@media (prefers-color-scheme: dark) {
+  :root { --fondo:#0E1513; --superficie:#18211E; --tinta:#EEF3F0; --gris:#A9B8B1; --enlace:#5FD3A8; --verde:#12A174; --borde:#26322E; --jade:#5FD3A8; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--fondo); color:var(--tinta); font:17px/1.65 'Plus Jakarta Sans', system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom: 28px; }
+header img { height: 48px; vertical-align: middle; }
+header > a { display:flex; align-items:center; gap:8px; text-decoration:none; }
+.marca { font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 26px; color: var(--tinta); }
+.marca span { color: var(--jade); }
+nav a { color: var(--enlace); font-weight: 600; text-decoration: none; margin-left: 16px; }
+h1 { font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p, li { color: var(--tinta); }
+.nota { color: var(--gris); }
+a { color: var(--enlace); overflow-wrap: anywhere; }
+.tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: 20px; padding: 8px 28px 24px; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
+.lema { font-size: 22px; color: var(--gris); margin: 0 0 24px; }
+.puntos { display:grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin: 24px 0; }
+.punto { background: var(--superficie); border: 1px solid var(--borde); border-radius: 18px; padding: 16px 18px; }
+.punto b { display:block; margin-bottom: 4px; }
+.boton { display:inline-block; background: var(--verde); color: #fff; padding: 12px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header><a href="./"><picture><source srcset="logo-noche.svg" media="(prefers-color-scheme: dark)"><img src="logo.svg" alt=""></picture><span class="marca">quetz<span>id</span></span></a><nav><a href="privacidad.html">Privacidad</a><a href="privacy.html" lang="en">English</a></nav></header>
+<h1>Tus documentos de identidad, siempre contigo</h1>
+<p class="lema">Tu identidad, libre y segura.</p>
+<p>Quetzid guarda tu DPI, pasaporte, licencias y visas en tu teléfono, con la foto real de cada documento,
+y te avisa antes de que venzan.</p>
+<div class="puntos">
+<div class="punto"><b>Solo en tu teléfono</b>Sin cuentas, sin nube y sin servidores. Nadie más puede ver tus documentos.</div>
+<div class="punto"><b>Todo cifrado</b>Cada foto y cada dato se cifran, y se abren con tu PIN, huella o rostro.</div>
+<div class="punto"><b>Escanea y listo</b>La app recorta la foto y lee los datos por ti: nombre, número y fechas.</div>
+<div class="punto"><b>Sin anuncios</b>Quetzid no muestra publicidad ni vende tus datos.</div>
+</div>
+<p class="nota">Próximamente en Google Play. Quetzid no es una app oficial ni está afiliada a RENAP ni a ninguna institución de gobierno.</p>
+<footer>Quetzid · Hecha en Guatemala · <a href="mailto:quetzid.app@gmail.com">quetzid.app@gmail.com</a></footer>
+</main>
+</body>
+</html>
