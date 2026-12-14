@@ -57,14 +57,15 @@ footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
 <h2>1. What data Quetzid stores</h2>
 <ul>
 <li>Photos of your documents (front and back).</li>
-<li>The details you type or the app reads from the photos: document type, holder's name, number, country, license class, and dates of birth, issue and expiry.</li>
+<li>PDF files you add to a document, for example an official ID certification or a vehicle registration card.</li>
+<li>The details you type or the app reads from the photos: document type, holder's name, number or plate, country, license class, vehicle make and model, and dates of birth, issue and expiry.</li>
 <li>Your settings: reminders, auto-lock time and app icon.</li>
 <li>Your PIN is not stored. Only a value derived from it (with Argon2id) is kept to check it.</li>
 </ul>
 <p>All of this stays on your phone. Quetzid does not send it to any server.</p>
 <h2>2. How it is protected</h2>
 <ul>
-<li>Photos and details are encrypted with XChaCha20-Poly1305, and each document has its own key.</li>
+<li>Photos, PDFs and details are encrypted with XChaCha20-Poly1305, and each document has its own key.</li>
 <li>The main key is protected by your PIN and, if you turn on fingerprint or face unlock, by the phone's secure key store (Android Keystore).</li>
 <li>The app locks itself, blocks screenshots and hides its content in the recent apps list.</li>
 <li>Your documents are not included in the phone's automatic backups.</li>
@@ -73,6 +74,7 @@ footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
 <p>If you create a backup, Quetzid makes a file with your documents and their photos, encrypted with the password you choose (Argon2id and XChaCha20-Poly1305). You decide where to keep it: Quetzid does not upload it anywhere. If you store it in a cloud service, that service keeps the encrypted file under its own privacy policy. Without the password no one can open it, and a forgotten password cannot be recovered.</p>
 <h2>4. Sharing a copy</h2>
 <p>If you share a document, Quetzid creates a copy with a watermark saying who it is for and the date, and hands it to the app you choose (for example, WhatsApp or email). From then on the copy leaves Quetzid and is subject to the rules of that app and of whoever receives it. Quetzid deletes its temporary copy the next time you share something or open the app. The saved document does not change.</p>
+<p>If you share a PDF, it is handed over as it is, without a watermark, so it keeps its validity.</p>
 <h2>5. Camera and text recognition</h2>
 <ul>
 <li>To scan, Quetzid uses the Google Play services document scanner, which runs on your phone. You can also take the photo with the phone's camera app or pick one from your gallery. Quetzid receives the photo, removes its location and other hidden data, encrypts it and deletes the temporary copy.</li>
@@ -92,7 +94,7 @@ footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
 <li><strong>Biometrics:</strong> to unlock with fingerprint or face.</li>
 <li><strong>Run at startup:</strong> to reschedule reminders after the phone restarts.</li>
 </ul>
-<p>Quetzid does not ask for access to your location, contacts, microphone or files. When you create or restore a backup, it only saves or opens the file you pick, and from your gallery it only receives the photo you pick.</p>
+<p>Quetzid does not ask for access to your location, contacts, microphone or files. When you create or restore a backup, it only saves or opens the file you pick, and from your gallery it only receives the photo you pick. The same goes for PDFs: it only receives the file you pick.</p>
 <h2>10. How to delete your data</h2>
 <p>You can delete a document from its details screen, or all of them from Settings → Your data → Delete all my documents. Uninstalling the app also deletes everything. Deleted data cannot be recovered, except from a backup you created. You delete backup files yourself, wherever you saved them.</p>
 <h2>11. Children</h2>

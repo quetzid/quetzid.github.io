@@ -57,14 +57,15 @@ footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
 <h2>1. Qué datos guarda Quetzid</h2>
 <ul>
 <li>Las fotos de tus documentos (frente y reverso).</li>
-<li>Los datos que escribes o que la app lee de las fotos: tipo de documento, nombre del titular, número, país, tipo de licencia y fechas de nacimiento, emisión y vencimiento.</li>
+<li>Los archivos PDF que agregues a un documento, por ejemplo una certificación de RENAP o la tarjeta de circulación de la SAT.</li>
+<li>Los datos que escribes o que la app lee de las fotos: tipo de documento, nombre del titular, número o placa, país, tipo de licencia, marca y línea del vehículo y fechas de nacimiento, emisión y vencimiento.</li>
 <li>Tus ajustes: avisos, tiempo de bloqueo e ícono.</li>
 <li>Tu PIN no se guarda. Solo se guarda un dato derivado de él (con Argon2id) que sirve para comprobarlo.</li>
 </ul>
 <p>Todo esto se queda en tu teléfono. Quetzid no lo envía a ningún servidor.</p>
 <h2>2. Cómo se protegen</h2>
 <ul>
-<li>Las fotos y los datos se cifran con XChaCha20-Poly1305, y cada documento tiene su propia llave.</li>
+<li>Las fotos, los PDF y los datos se cifran con XChaCha20-Poly1305, y cada documento tiene su propia llave.</li>
 <li>La llave principal está protegida por tu PIN y, si activas la huella o el rostro, por el almacén seguro del teléfono (Android Keystore).</li>
 <li>La app se bloquea sola, no permite capturas de pantalla y oculta su contenido en la lista de apps recientes.</li>
 <li>Tus documentos no se incluyen en las copias de seguridad automáticas del teléfono.</li>
@@ -73,6 +74,7 @@ footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
 <p>Si creas un respaldo, Quetzid genera un archivo con tus documentos y sus fotos, cifrado con la contraseña que elijas (Argon2id y XChaCha20-Poly1305). Tú decides dónde guardarlo: Quetzid no lo sube a ningún lado. Si lo guardas en un servicio en la nube, ese servicio guarda el archivo cifrado y se rige por su propia política de privacidad. Sin la contraseña nadie puede abrirlo, y si la olvidas no se puede recuperar.</p>
 <h2>4. Compartir una copia</h2>
 <p>Si compartes un documento, Quetzid crea una copia con una marca de agua que dice para quién es y la fecha, y la entrega a la app que tú elijas (por ejemplo, WhatsApp o el correo). Desde ese momento la copia sale de Quetzid y queda bajo las reglas de esa app y de quien la recibe. Quetzid borra su copia temporal la próxima vez que compartes algo o que abres la app. El documento guardado no cambia.</p>
+<p>Si compartes un PDF, se entrega tal cual, sin marca de agua, para que no pierda su validez.</p>
 <h2>5. Cámara y lectura de texto</h2>
 <ul>
 <li>Para escanear, Quetzid usa el escáner de documentos de Google Play services, que funciona en tu teléfono. También puedes tomar la foto con la app de cámara del teléfono o elegir una foto de tu galería. Quetzid recibe la foto, le quita la ubicación y otros datos ocultos, la cifra y borra la copia temporal.</li>
@@ -92,7 +94,7 @@ footer { margin-top: 40px; color: var(--gris); font-size: 15px; }
 <li><strong>Biometría:</strong> para desbloquear con huella o rostro.</li>
 <li><strong>Iniciar al encender el teléfono:</strong> para volver a programar los avisos después de reiniciar.</li>
 </ul>
-<p>Quetzid no pide acceso a tu ubicación, contactos, micrófono ni a tus archivos. Al crear o restaurar un respaldo, solo guarda o abre el archivo que tú eliges, y de tu galería solo recibe la foto que eliges.</p>
+<p>Quetzid no pide acceso a tu ubicación, contactos, micrófono ni a tus archivos. Al crear o restaurar un respaldo, solo guarda o abre el archivo que tú eliges, y de tu galería solo recibe la foto que eliges. Con los PDF pasa lo mismo: solo recibe el archivo que eliges.</p>
 <h2>10. Cómo borrar tus datos</h2>
 <p>Puedes borrar un documento desde su detalle, o todos desde Ajustes → Tus datos → Borrar todos mis documentos. Desinstalar la app también borra todo. Lo que se borra no se puede recuperar, salvo desde un respaldo que hayas creado. Los archivos de respaldo los borras tú desde donde los guardaste.</p>
 <h2>11. Menores de edad</h2>
